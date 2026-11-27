@@ -137,9 +137,9 @@ export default function App() {
           </div>
           <div>
             <h1 className="text-sm font-bold tracking-tight text-slate-900">
-              Python Stat Tools
+              React Stat Tools
             </h1>
-            <p className="text-[11px] text-slate-500">v2026.1 · by Ken Harmon</p>
+            <p className="text-[11px] text-slate-500">v2026.2 · by Ken Harmon</p>
           </div>
         </div>
       </div>
